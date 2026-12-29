@@ -1,6 +1,35 @@
 # Análise de Dados do Censo Escolar 2025
 ### Da coleta e tratamento dos dados à geração de insights educacionais
 
+## Dashboard – Distribuição
+
+![Dashboard Distribuição](P5(1).png)
+
+##  Pública x Privada
+
+![ Pública x Privada](P5(2).png)
+
+## Infraestrutura
+
+![Infraestrutura](P5(3).png)
+
+## Alunos x Docentes
+
+![Alunos x Docentes](P5(4).png)
+
+## Etapas de ensino
+
+![Etapas de ensino](P5(5).png)
+
+## Rural x Urbano
+
+![Rural x Urbano](P5(6).png)
+
+## Cobertura
+
+![Cobertura](P5(7).png)
+
+
 ## 1. Visão geral do projeto
 
 Este projeto apresenta uma análise exploratória dos dados do Censo Escolar 2025, com o objetivo de investigar a distribuição das matrículas, a estrutura da rede de ensino, as condições de infraestrutura das escolas e as desigualdades educacionais entre regiões, estados e municípios brasileiros.
