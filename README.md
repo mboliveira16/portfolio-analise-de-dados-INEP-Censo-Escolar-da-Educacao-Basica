@@ -113,6 +113,8 @@ Os valores ausentes foram preservados como nulos quando representavam ausência 
 
 ### 7.1 Distribuição das matrículas
 
+![Dashboard Distribuição](P5(1).png)
+
 **Pergunta:** Onde estão concentradas as matrículas da educação básica?
 
 Indicadores:
@@ -128,6 +130,8 @@ Indicadores:
 
 ### 7.2 Rede pública x rede privada
 
+![ Pública x Privada](P5(2).png)
+
 **Pergunta:** Qual é a participação de cada rede de ensino?
 
 Indicadores:
@@ -142,24 +146,25 @@ Indicadores:
 
 ### 7.3 Infraestrutura escolar
 
+![Infraestrutura](P5(3).png)
+
 **Pergunta:** Quais são as principais carências de infraestrutura?
 
 Indicadores:
 - Acesso à internet.
-- Banda larga.
 - Água potável.
 - Biblioteca ou sala de leitura.
-- Laboratório de informática.
-- Laboratório de ciências.
 - Quadra de esportes.
 - Banheiro acessível.
-- Energia elétrica e esgotamento sanitário.
+
 
 **Insight a destacar:** Identificar os indicadores com menor cobertura e as maiores diferenças entre escolas públicas e privadas e entre áreas urbanas e rurais.
 
 **Recomendação:** Priorizar investimentos nas condições básicas de funcionamento e nos recursos que apresentam maiores desigualdades.
 
 ### 7.4 Relação entre alunos, docentes e turmas
+
+![Alunos x Docentes](P5(4).png)
 
 **Pergunta:** Onde existem possíveis situações de sobrecarga educacional?
 
@@ -175,6 +180,8 @@ Indicadores:
 
 ### 7.5 Distribuição por etapa de ensino
 
+![Etapas de ensino](P5(5).png)
+
 **Pergunta:** Quais etapas concentram o maior volume de matrículas?
 
 Análises:
@@ -189,6 +196,8 @@ Análises:
 
 ### 7.6 Desigualdade entre áreas rurais e urbanas
 
+![Rural x Urbano](P5(6).png)
+
 **Pergunta:** Existem diferenças significativas nas condições educacionais entre o campo e a cidade?
 
 Indicadores:
@@ -197,7 +206,6 @@ Indicadores:
 - Matrículas por escola.
 - Acesso à internet.
 - Água potável.
-- Esgotamento sanitário.
 - Infraestrutura esportiva e tecnológica.
 
 **Insight a destacar:** Identificar as maiores diferenças de infraestrutura e oferta educacional entre escolas rurais e urbanas.
@@ -205,6 +213,8 @@ Indicadores:
 **Recomendação:** Desenvolver estratégias específicas para reduzir as desigualdades de infraestrutura e acesso à educação nas áreas rurais.
 
 ### 7.7 Estimativa de cobertura educacional
+
+![Cobertura](P5(7).png)
 
 **Pergunta:** Quais municípios apresentam possíveis lacunas na oferta educacional?
 
